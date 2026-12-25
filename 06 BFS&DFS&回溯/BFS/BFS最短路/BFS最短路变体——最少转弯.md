@@ -9,7 +9,7 @@
    路径只包含水平或者竖直的直线段。路径不能穿过别的游戏卡片。但是允许路径临时离开矩形板。  
    下面是一个例子：
 
-![](https://programming.pku.edu.cn/probset/7854ebcf1a8e4dbb98b3c87b684492a2/6bf6c168a268492d83740cfeaf60e968/1137_1.jpg)
+![最少转弯example](F:\LycheeYummy__CS&AI__Archive\data structure & algorithm\LycheeYummyAlgorithmNotes\06 BFS&DFS&回溯\BFS\BFS最短路\最少转弯示意图\最少转弯example.jpg)
 
 这里在(1, 3)和(4, 4)处的游戏卡片是可以相连的。而在 (2, 3) 和 (3, 4) 处的游戏卡是不相连的，因为连接他们的每条路径都必须要穿过别的游戏卡片。  
    你现在要在小游戏里面判断是否存在一条满足题意的路径能连接给定的两个游戏卡片。
